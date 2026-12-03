@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The World in One Page</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1024px; height: 1024px; overflow: hidden;
+  background: #ffffff; color: #0c1a3a;
+  font-family: "DejaVu Sans", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.page {
+  width: 1024px; height: 1024px;
+  padding: 26px 46px 22px 46px;
+  display: flex; flex-direction: column;
+}
+.masthead {
+  text-align: center;
+  padding-bottom: 10px;
+}
+.masthead h1 {
+  font-size: 46px; font-weight: 700; letter-spacing: 1px;
+  line-height: 1; text-transform: uppercase;
+}
+.rule {
+  border: 0; border-top: 3px solid #0c1a3a; margin-top: 10px;
+}
+.rule.thin { border-top-width: 1px; }
+.date {
+  text-align: center; padding: 9px 0 3px 0;
+}
+.date h2 {
+  font-size: 33px; font-weight: 700; letter-spacing: 2px; line-height: 1;
+}
+.standfirst {
+  text-align: center; font-style: italic; font-size: 17px;
+  padding: 9px 0 12px 0;
+}
+.lead {
+  border-top: 3px solid #0c1a3a; padding-top: 12px;
+}
+.kicker {
+  color: #b3121b; font-weight: 700; font-size: 14px;
+  letter-spacing: 2px; text-transform: uppercase;
+}
+.lead .kicker { font-size: 16px; }
+.lead h3 {
+  font-size: 40px; font-weight: 700; line-height: 1.05;
+  padding: 6px 0 8px 0;
+}
+.lead p { font-size: 18px; line-height: 1.34; }
+.grid {
+  border-top: 1px solid #0c1a3a;
+  margin-top: 18px; padding-top: 18px;
+  display: grid; grid-template-columns: 1fr 1fr;
+  column-gap: 40px; row-gap: 0;
+  flex: 1 1 auto;
+  align-content: space-between;
+  padding-bottom: 6px;
+}
+.brief {
+  padding: 0 0 14px 0;
+}
+.brief h4 {
+  font-size: 23px; font-weight: 700; line-height: 1.14;
+  padding: 4px 0 7px 0;
+}
+.brief p { font-size: 15.5px; line-height: 1.34; }
+.brief:nth-child(odd) { padding-right: 2px; }
+.brief:nth-child(even) { padding-left: 2px; }
+.footer {
+  margin-top: auto;
+  border-top: 1px solid #0c1a3a;
+  padding-top: 9px;
+  text-align: center;
+}
+.footer p { font-size: 12.5px; line-height: 1.35; color: #0c1a3a; }
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="masthead">
+    <h1>The World in One Page</h1>
+    <hr class="rule">
+  </header>
+  <div class="date"><h2>Thursday 3 December 2026</h2></div>
+  <div class="standfirst">The day in seven stories</div>
+  <section class="lead">
+    <div class="kicker">BEIJING</div>
+    <h3>Kim makes first state visit to China in 15 years</h3>
+    <p>North Korean leader Kim Jong Un meets Xi Jinping in Beijing on his first state visit to China in 15 years; Xi pledges steadfast support as the two agree to tighten ties.</p>
+  </section>
+  <section class="grid">
+<div class="brief"><div class="kicker">WASHINGTON</div><h4>Senate passes Epstein files bill, sends it to Trump</h4><p>The US Senate passes a bill letting states and victims sue for the release of the Epstein files and sends it to President Trump.</p></div>
+<div class="brief"><div class="kicker">SYRIA</div><h4>Trump authorizes US military aid to Syria</h4><p>President Trump authorizes US military aid to Syria as Washington deepens its engagement with Damascus.</p></div>
+<div class="brief"><div class="kicker">CALIFORNIA</div><h4>Storm brings floods and mudslides to Southern California</h4><p>Extreme rainfall slams Southern California with life-threatening flash floods and mudslides as a powerful winter storm hits the coast.</p></div>
+<div class="brief"><div class="kicker">HAITI</div><h4>Haiti opens new public hospital in triumph over gangs</h4><p>Haiti opens a new public hospital, a major triumph over the violent gangs that have gripped the country.</p></div>
+<div class="brief"><div class="kicker">SPACE</div><h4>Pentagon says China recently tested a space weapon</h4><p>The Pentagon says China recently tested a space weapon, in a new warning about the militarization of orbit.</p></div>
+<div class="brief"><div class="kicker">INDIA</div><h4>India to build new nuclear-powered submarines</h4><p>Navy Chief Admiral Krishna Swaminathan confirms India will build a new generation of indigenously designed nuclear-powered ballistic missile submarines.</p></div>
+  </section>
+  <footer class="footer">
+    <hr class="rule thin">
+    <p>All events of Thursday 3 December 2026. Sources: Associated Press, Agence France-Presse, Reuters, Manila Times, Qatar Tribune, Mathrubhumi.</p>
+  </footer>
+</div>
+</body>
+</html>
